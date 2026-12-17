@@ -1,0 +1,63 @@
+{
+  "levies": {
+    "gold": 25,
+    "materials": 5,
+    "manpower": 100,
+    "speedDays": 5,
+    "attack": 4,
+    "defense": 5,
+    "moraleMax": 60,
+    "upkeepGold": 3,
+    "upkeepFood": 4,
+    "supplyWeight": 0.8
+  },
+  "pikemen": {
+    "gold": 45,
+    "materials": 20,
+    "manpower": 100,
+    "speedDays": 5,
+    "attack": 7,
+    "defense": 11,
+    "moraleMax": 80,
+    "upkeepGold": 6,
+    "upkeepFood": 5,
+    "supplyWeight": 1.0
+  },
+  "archers": {
+    "gold": 50,
+    "materials": 25,
+    "manpower": 100,
+    "speedDays": 5,
+    "attack": 10,
+    "defense": 6,
+    "moraleMax": 75,
+    "upkeepGold": 7,
+    "upkeepFood": 5,
+    "supplyWeight": 1.0
+  },
+  "cavalry": {
+    "gold": 110,
+    "materials": 50,
+    "manpower": 100,
+    "speedDays": 3,
+    "attack": 16,
+    "defense": 9,
+    "moraleMax": 90,
+    "upkeepGold": 15,
+    "upkeepFood": 9,
+    "supplyWeight": 1.8
+  },
+  "siege": {
+    "gold": 120,
+    "materials": 85,
+    "manpower": 100,
+    "speedDays": 9,
+    "attack": 3,
+    "siegeAttack": 45,
+    "defense": 4,
+    "moraleMax": 70,
+    "upkeepGold": 12,
+    "upkeepFood": 7,
+    "supplyWeight": 2.2
+  }
+}
