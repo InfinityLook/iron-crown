@@ -1,0 +1,55 @@
+[
+  {
+    "id": "royal_supporter",
+    "category": "supporter",
+    "titleKey": "shop.supporter.title",
+    "priceFallbackUsd": 2.99,
+    "status": "active",
+    "includedIds": [
+      "royal_supporter"
+    ]
+  },
+  {
+    "id": "pack_crusades",
+    "category": "scenario",
+    "titleKey": "shop.crusades.title",
+    "priceFallbackUsd": 3.99,
+    "status": "coming_soon",
+    "includedIds": [
+      "pack_crusades"
+    ]
+  },
+  {
+    "id": "pack_north_east",
+    "category": "scenario",
+    "titleKey": "shop.north_east.title",
+    "priceFallbackUsd": 3.99,
+    "status": "coming_soon",
+    "includedIds": [
+      "pack_north_east"
+    ]
+  },
+  {
+    "id": "cosmetic_themes",
+    "category": "cosmetic",
+    "titleKey": "shop.themes.title",
+    "priceFallbackUsd": 1.99,
+    "status": "coming_soon",
+    "includedIds": [
+      "cosmetic_themes"
+    ]
+  },
+  {
+    "id": "grand_bundle",
+    "category": "bundle",
+    "titleKey": "shop.bundle.title",
+    "priceFallbackUsd": 7.99,
+    "status": "coming_soon",
+    "includedIds": [
+      "royal_supporter",
+      "pack_crusades",
+      "pack_north_east",
+      "cosmetic_themes"
+    ]
+  }
+]
