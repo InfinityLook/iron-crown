@@ -1,0 +1,13 @@
+:root {
+  --bg: #1b222c;
+  --surface: #252f3d;
+  --surface-elevated: #2f3c4e;
+  --text: #f1f5f9;
+  --text-muted: #94a3b8;
+  --accent: #e0a82e;
+  --success: #2ecc71;
+  --danger: #e74c3c;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --radius: 14px;
+}
