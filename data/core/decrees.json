@@ -1,0 +1,56 @@
+{
+  "warfare": [
+    {
+      "id": "iron_forging",
+      "costGold": 80,
+      "days": 40,
+      "effect": {
+        "attackBonus": 0.1
+      }
+    },
+    {
+      "id": "siege_craft",
+      "costGold": 120,
+      "days": 55,
+      "effect": {
+        "siegeBonus": 0.25
+      }
+    }
+  ],
+  "economy": [
+    {
+      "id": "royal_mint",
+      "costGold": 70,
+      "days": 35,
+      "effect": {
+        "goldBonus": 0.15
+      }
+    },
+    {
+      "id": "granary_law",
+      "costGold": 90,
+      "days": 45,
+      "effect": {
+        "foodBonus": 0.2
+      }
+    }
+  ],
+  "administration": [
+    {
+      "id": "supply_roads",
+      "costGold": 85,
+      "days": 40,
+      "effect": {
+        "supplyCapBonus": 20
+      }
+    },
+    {
+      "id": "envoys",
+      "costGold": 100,
+      "days": 45,
+      "effect": {
+        "allianceSlots": 1
+      }
+    }
+  ]
+}

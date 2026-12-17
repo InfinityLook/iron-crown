@@ -1,0 +1,127 @@
+{
+  "farm": {
+    "nameKey": "building.farm",
+    "levels": [
+      {
+        "level": 1,
+        "gold": 60,
+        "materials": 40,
+        "days": 20,
+        "foodPerMonth": 12,
+        "supplyCap": 15
+      },
+      {
+        "level": 2,
+        "gold": 130,
+        "materials": 90,
+        "days": 35,
+        "foodPerMonth": 26,
+        "supplyCap": 30
+      },
+      {
+        "level": 3,
+        "gold": 250,
+        "materials": 180,
+        "days": 50,
+        "foodPerMonth": 45,
+        "supplyCap": 50
+      }
+    ]
+  },
+  "market": {
+    "nameKey": "building.market",
+    "levels": [
+      {
+        "level": 1,
+        "gold": 70,
+        "materials": 30,
+        "days": 20,
+        "goldPerMonth": 15,
+        "tradeBonus": 0.05
+      },
+      {
+        "level": 2,
+        "gold": 150,
+        "materials": 70,
+        "days": 35,
+        "goldPerMonth": 32,
+        "tradeBonus": 0.12
+      },
+      {
+        "level": 3,
+        "gold": 280,
+        "materials": 140,
+        "days": 50,
+        "goldPerMonth": 55,
+        "tradeBonus": 0.2
+      }
+    ]
+  },
+  "barracks": {
+    "nameKey": "building.barracks",
+    "levels": [
+      {
+        "level": 1,
+        "gold": 65,
+        "materials": 55,
+        "days": 25,
+        "manpowerPerMonth": 20,
+        "unlocks": [
+          "pikemen",
+          "archers"
+        ]
+      },
+      {
+        "level": 2,
+        "gold": 140,
+        "materials": 120,
+        "days": 40,
+        "manpowerPerMonth": 40,
+        "unlocks": [
+          "cavalry"
+        ],
+        "attackBonus": 0.1
+      },
+      {
+        "level": 3,
+        "gold": 260,
+        "materials": 220,
+        "days": 55,
+        "manpowerPerMonth": 70,
+        "unlocks": [
+          "siege"
+        ],
+        "attackBonus": 0.2
+      }
+    ]
+  },
+  "fort": {
+    "nameKey": "building.fort",
+    "levels": [
+      {
+        "level": 1,
+        "gold": 80,
+        "materials": 70,
+        "days": 30,
+        "defenseBonus": 0.2,
+        "siegeSlow": 0.2
+      },
+      {
+        "level": 2,
+        "gold": 170,
+        "materials": 150,
+        "days": 45,
+        "defenseBonus": 0.4,
+        "siegeSlow": 0.4
+      },
+      {
+        "level": 3,
+        "gold": 310,
+        "materials": 270,
+        "days": 60,
+        "defenseBonus": 0.65,
+        "siegeSlow": 0.6
+      }
+    ]
+  }
+}

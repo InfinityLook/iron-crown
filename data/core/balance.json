@@ -1,0 +1,40 @@
+{
+  "dayDurationMs": 800,
+  "daysPerMonth": 30,
+  "baseRegionProduction": {
+    "gold": 12,
+    "food": 10,
+    "materials": 8,
+    "manpower": 25
+  },
+  "terrainModifiers": {
+    "plains": {
+      "baseSupply": 300,
+      "moveSpeed": 1.0,
+      "cavalryAttack": 1.25,
+      "defenderDefense": 1.0
+    },
+    "forest_hills": {
+      "baseSupply": 220,
+      "moveSpeed": 0.8,
+      "archersDefense": 1.2,
+      "cavalryAttack": 0.75,
+      "defenderDefense": 1.15
+    },
+    "mountains": {
+      "baseSupply": 120,
+      "moveSpeed": 0.6,
+      "cavalryAttack": 0.55,
+      "defenderDefense": 1.35
+    },
+    "coast_port": {
+      "baseSupply": 280,
+      "moveSpeed": 1.0,
+      "tradeBonus": 1.15,
+      "defenderDefense": 1.0
+    }
+  },
+  "victory": {
+    "controlPercent": 100
+  }
+}

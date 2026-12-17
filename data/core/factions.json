@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bohemia",
+    "name": "Kingdom of Bohemia",
+    "color": "#c0392b",
+    "difficulty": "medium",
+    "aiProfile": "fortress_builder",
+    "trait": "fort_defense_25"
+  },
+  {
+    "id": "france",
+    "name": "Kingdom of France",
+    "color": "#2980b9",
+    "difficulty": "easy",
+    "aiProfile": "conqueror",
+    "trait": "tax_gold_15"
+  },
+  {
+    "id": "england",
+    "name": "Kingdom of England",
+    "color": "#e74c3c",
+    "difficulty": "easy",
+    "aiProfile": "opportunist",
+    "trait": "archers_25"
+  },
+  {
+    "id": "hre",
+    "name": "Holy Roman Empire",
+    "color": "#d4ac0d",
+    "difficulty": "medium",
+    "aiProfile": "conqueror",
+    "trait": "cavalry_20"
+  },
+  {
+    "id": "hungary",
+    "name": "Kingdom of Hungary",
+    "color": "#27ae60",
+    "difficulty": "medium",
+    "aiProfile": "fortress_builder",
+    "trait": "manpower_20"
+  },
+  {
+    "id": "venice",
+    "name": "Republic of Venice",
+    "color": "#16a085",
+    "difficulty": "hard",
+    "aiProfile": "merchant_prince",
+    "trait": "port_trade_35"
+  },
+  {
+    "id": "byzantium",
+    "name": "Byzantine Empire",
+    "color": "#8e44ad",
+    "difficulty": "hard",
+    "aiProfile": "fortress_builder",
+    "trait": "defender_morale_15"
+  },
+  {
+    "id": "castile",
+    "name": "Kingdom of Castile",
+    "color": "#e67e22",
+    "difficulty": "medium",
+    "aiProfile": "conqueror",
+    "trait": "low_attrition_25"
+  }
+]

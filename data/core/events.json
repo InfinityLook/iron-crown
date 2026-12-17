@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bountiful_harvest",
+    "titleKey": "event.harvest.title",
+    "descKey": "event.harvest.desc",
+    "choices": [
+      {
+        "labelKey": "event.harvest.a",
+        "effects": {
+          "food": 60
+        }
+      },
+      {
+        "labelKey": "event.harvest.b",
+        "effects": {
+          "food": 30,
+          "morale": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "wandering_mercenaries",
+    "titleKey": "event.mercs.title",
+    "descKey": "event.mercs.desc",
+    "choices": [
+      {
+        "labelKey": "event.mercs.a",
+        "effects": {
+          "gold": -60,
+          "pikemen": 200
+        }
+      },
+      {
+        "labelKey": "event.mercs.b",
+        "effects": {
+          "gold": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "foreign_caravan",
+    "titleKey": "event.caravan.title",
+    "descKey": "event.caravan.desc",
+    "choices": [
+      {
+        "labelKey": "event.caravan.a",
+        "effects": {
+          "food": -30,
+          "gold": 85
+        }
+      },
+      {
+        "labelKey": "event.caravan.b",
+        "effects": {
+          "gold": 25
+        }
+      }
+    ]
+  }
+]

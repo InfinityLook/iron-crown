@@ -1,0 +1,430 @@
+[
+  {
+    "id": "ile_de_france",
+    "name": "Île-de-France",
+    "owner": "france",
+    "capital": true,
+    "terrain": "plains",
+    "resource": "grain",
+    "neighbors": [
+      "normandy",
+      "burgundy",
+      "flanders",
+      "anjou"
+    ],
+    "x": 165,
+    "y": 230
+  },
+  {
+    "id": "normandy",
+    "name": "Normandy",
+    "owner": "france",
+    "terrain": "coast_port",
+    "resource": "grain",
+    "neighbors": [
+      "ile_de_france",
+      "brittany",
+      "anjou",
+      "london"
+    ],
+    "x": 135,
+    "y": 210
+  },
+  {
+    "id": "brittany",
+    "name": "Brittany",
+    "owner": "neutral",
+    "terrain": "coast_port",
+    "resource": "timber",
+    "neighbors": [
+      "normandy",
+      "anjou"
+    ],
+    "x": 100,
+    "y": 225
+  },
+  {
+    "id": "anjou",
+    "name": "Anjou",
+    "owner": "england",
+    "terrain": "plains",
+    "resource": "grain",
+    "neighbors": [
+      "normandy",
+      "brittany",
+      "aquitaine",
+      "ile_de_france"
+    ],
+    "x": 140,
+    "y": 245
+  },
+  {
+    "id": "aquitaine",
+    "name": "Aquitaine",
+    "owner": "france",
+    "terrain": "forest_hills",
+    "resource": "grain",
+    "neighbors": [
+      "anjou",
+      "burgundy",
+      "aragon"
+    ],
+    "x": 140,
+    "y": 290
+  },
+  {
+    "id": "burgundy",
+    "name": "Burgundy",
+    "owner": "france",
+    "terrain": "forest_hills",
+    "resource": "timber",
+    "neighbors": [
+      "ile_de_france",
+      "aquitaine",
+      "swabia",
+      "rhineland"
+    ],
+    "x": 195,
+    "y": 265
+  },
+  {
+    "id": "flanders",
+    "name": "Flanders",
+    "owner": "neutral",
+    "terrain": "coast_port",
+    "resource": "gold_trade",
+    "neighbors": [
+      "ile_de_france",
+      "rhineland",
+      "london"
+    ],
+    "x": 185,
+    "y": 190
+  },
+  {
+    "id": "rhineland",
+    "name": "Rhineland",
+    "owner": "hre",
+    "terrain": "forest_hills",
+    "resource": "iron_stone",
+    "neighbors": [
+      "flanders",
+      "burgundy",
+      "swabia",
+      "saxony"
+    ],
+    "x": 225,
+    "y": 210
+  },
+  {
+    "id": "saxony",
+    "name": "Saxony",
+    "owner": "hre",
+    "terrain": "forest_hills",
+    "resource": "iron_stone",
+    "neighbors": [
+      "rhineland",
+      "bavaria",
+      "bohemia",
+      "pomerania"
+    ],
+    "x": 260,
+    "y": 185
+  },
+  {
+    "id": "bavaria",
+    "name": "Bavaria",
+    "owner": "hre",
+    "capital": true,
+    "terrain": "forest_hills",
+    "resource": "timber",
+    "neighbors": [
+      "saxony",
+      "swabia",
+      "bohemia",
+      "austria"
+    ],
+    "x": 265,
+    "y": 235
+  },
+  {
+    "id": "swabia",
+    "name": "Swabia",
+    "owner": "hre",
+    "terrain": "mountains",
+    "resource": "iron_stone",
+    "neighbors": [
+      "burgundy",
+      "rhineland",
+      "bavaria",
+      "lombardy"
+    ],
+    "x": 230,
+    "y": 255
+  },
+  {
+    "id": "austria",
+    "name": "Austria",
+    "owner": "neutral",
+    "terrain": "mountains",
+    "resource": "iron_stone",
+    "neighbors": [
+      "bavaria",
+      "bohemia",
+      "moravia",
+      "pannonia",
+      "venice"
+    ],
+    "x": 300,
+    "y": 250
+  },
+  {
+    "id": "bohemia",
+    "name": "Bohemia",
+    "owner": "bohemia",
+    "capital": true,
+    "terrain": "forest_hills",
+    "resource": "iron_stone",
+    "neighbors": [
+      "saxony",
+      "bavaria",
+      "austria",
+      "moravia"
+    ],
+    "x": 295,
+    "y": 215
+  },
+  {
+    "id": "moravia",
+    "name": "Moravia",
+    "owner": "bohemia",
+    "terrain": "plains",
+    "resource": "grain",
+    "neighbors": [
+      "bohemia",
+      "austria",
+      "pannonia",
+      "poland"
+    ],
+    "x": 325,
+    "y": 220
+  },
+  {
+    "id": "london",
+    "name": "London",
+    "owner": "england",
+    "capital": true,
+    "terrain": "coast_port",
+    "resource": "gold_trade",
+    "neighbors": [
+      "wessex",
+      "york",
+      "flanders",
+      "normandy"
+    ],
+    "x": 145,
+    "y": 155
+  },
+  {
+    "id": "wessex",
+    "name": "Wessex",
+    "owner": "england",
+    "terrain": "plains",
+    "resource": "grain",
+    "neighbors": [
+      "london",
+      "york"
+    ],
+    "x": 115,
+    "y": 160
+  },
+  {
+    "id": "york",
+    "name": "York",
+    "owner": "england",
+    "terrain": "forest_hills",
+    "resource": "iron_stone",
+    "neighbors": [
+      "london",
+      "wessex",
+      "scotland"
+    ],
+    "x": 135,
+    "y": 120
+  },
+  {
+    "id": "scotland",
+    "name": "Scotland",
+    "owner": "neutral",
+    "terrain": "mountains",
+    "resource": "timber",
+    "neighbors": [
+      "york"
+    ],
+    "x": 125,
+    "y": 85
+  },
+  {
+    "id": "poland",
+    "name": "Poland",
+    "owner": "neutral",
+    "terrain": "plains",
+    "resource": "grain",
+    "neighbors": [
+      "moravia",
+      "pomerania"
+    ],
+    "x": 350,
+    "y": 185
+  },
+  {
+    "id": "pomerania",
+    "name": "Pomerania",
+    "owner": "neutral",
+    "terrain": "coast_port",
+    "resource": "timber",
+    "neighbors": [
+      "saxony",
+      "poland"
+    ],
+    "x": 300,
+    "y": 150
+  },
+  {
+    "id": "castile",
+    "name": "Castile",
+    "owner": "castile",
+    "capital": true,
+    "terrain": "forest_hills",
+    "resource": "grain",
+    "neighbors": [
+      "leon",
+      "aragon",
+      "andalusia"
+    ],
+    "x": 95,
+    "y": 335
+  },
+  {
+    "id": "leon",
+    "name": "León",
+    "owner": "castile",
+    "terrain": "forest_hills",
+    "resource": "iron_stone",
+    "neighbors": [
+      "castile"
+    ],
+    "x": 60,
+    "y": 325
+  },
+  {
+    "id": "aragon",
+    "name": "Aragon",
+    "owner": "neutral",
+    "terrain": "mountains",
+    "resource": "gold_trade",
+    "neighbors": [
+      "aquitaine",
+      "castile"
+    ],
+    "x": 135,
+    "y": 335
+  },
+  {
+    "id": "andalusia",
+    "name": "Andalusia",
+    "owner": "castile",
+    "terrain": "plains",
+    "resource": "gold_trade",
+    "neighbors": [
+      "castile"
+    ],
+    "x": 90,
+    "y": 375
+  },
+  {
+    "id": "venice",
+    "name": "Venice",
+    "owner": "venice",
+    "capital": true,
+    "terrain": "coast_port",
+    "resource": "gold_trade",
+    "neighbors": [
+      "austria",
+      "lombardy",
+      "dalmatia"
+    ],
+    "x": 270,
+    "y": 285
+  },
+  {
+    "id": "lombardy",
+    "name": "Lombardy",
+    "owner": "neutral",
+    "terrain": "plains",
+    "resource": "grain",
+    "neighbors": [
+      "swabia",
+      "venice",
+      "rome"
+    ],
+    "x": 240,
+    "y": 295
+  },
+  {
+    "id": "rome",
+    "name": "Rome",
+    "owner": "neutral",
+    "terrain": "forest_hills",
+    "resource": "gold_trade",
+    "neighbors": [
+      "lombardy"
+    ],
+    "x": 265,
+    "y": 335
+  },
+  {
+    "id": "dalmatia",
+    "name": "Dalmatia",
+    "owner": "venice",
+    "terrain": "coast_port",
+    "resource": "timber",
+    "neighbors": [
+      "venice",
+      "pannonia",
+      "thrace"
+    ],
+    "x": 315,
+    "y": 310
+  },
+  {
+    "id": "pannonia",
+    "name": "Pannonia",
+    "owner": "hungary",
+    "capital": true,
+    "terrain": "plains",
+    "resource": "grain",
+    "neighbors": [
+      "austria",
+      "moravia",
+      "dalmatia",
+      "thrace"
+    ],
+    "x": 355,
+    "y": 260
+  },
+  {
+    "id": "thrace",
+    "name": "Thrace",
+    "owner": "byzantium",
+    "capital": true,
+    "terrain": "coast_port",
+    "resource": "gold_trade",
+    "neighbors": [
+      "dalmatia",
+      "pannonia"
+    ],
+    "x": 420,
+    "y": 330
+  }
+]
